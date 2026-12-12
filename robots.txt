@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Allow: /files/
 
-Sitemap: https://www.dastodj.it/sitemap.xml
+Sitemap: https://dastocss.github.io/Sito/sitemap.xml
