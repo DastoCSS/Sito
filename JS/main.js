@@ -14,7 +14,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   revealElements.forEach((el) => revealObserver.observe(el));
 
-
   // --- 2. Animazione Contatori Numerici ---
   const statNumbers = document.querySelectorAll('.stat[data-count] .stat-num');
 
@@ -24,7 +23,7 @@ document.addEventListener('DOMContentLoaded', () => {
         const target = entry.target;
         const parent = target.closest('.stat');
         const endValue = parseInt(parent.getAttribute('data-count'), 10);
-        
+
         let startValue = 0;
         const duration = 2000;
         const stepTime = Math.abs(Math.floor(duration / endValue));
@@ -48,7 +47,6 @@ document.addEventListener('DOMContentLoaded', () => {
     if (parent) countObserver.observe(parent);
   });
 
-
   // --- 3. Pulsante di Download Dinamico per Preventivo PDF ---
   const injectDownloadBtn = () => {
     const heroActions = document.querySelector('.hero-actions');
@@ -57,12 +55,11 @@ document.addEventListener('DOMContentLoaded', () => {
     const downloadBtn = document.createElement('a');
     downloadBtn.href = 'pdf/preventivo-dastodj.pdf';
     downloadBtn.className = 'cta-secondary';
-    downloadBtn.setAttribute('download', 'Preventivo-DASTO-DJ.pdf');
+    downloadBtn.setAttribute('download', 'Preventivo-DASTØ-DJ.pdf');
     downloadBtn.innerHTML = '📄 Scarica Info PDF';
-    
+
     heroActions.appendChild(downloadBtn);
   };
 
   injectDownloadBtn();
-
-}); // fine DOMContentLoaded
+});
