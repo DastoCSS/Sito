@@ -1,15 +1,15 @@
-/* DASTØ — nero, arancione #FF5A00 e tocchi oro, in linea con il press kit */
+/* DASTØ — nero e oro #D4AF37 (Brand Identity v1), in linea con il press kit */
 :root {
   --bg: #000000;
   --surface: #0d0d0d;
   --surface-border: #262626;
-  --accent: #ff5a00;
-  --gold: #c9a227;
+  --accent: #D4AF37;
+  --gold: #D4AF37;
   --green: #25d366;
   --text: #f2f2f2;
   --text-muted: #a3a3a3;
   --font-heading: 'Bebas Neue', sans-serif;
-  --font-body: 'DM Sans', sans-serif;
+  --font-body: 'Montserrat', sans-serif;
 }
 
 * {
