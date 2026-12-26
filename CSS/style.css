@@ -45,7 +45,7 @@ a {
   width: 100%;
   z-index: 100;
   background: rgba(0, 0, 0, 0.85);
-  border-bottom: 1px solid rgba(255, 90, 0, 0.35);
+  border-bottom: 1px solid rgba(212, 175, 55, 0.35);
   backdrop-filter: blur(10px);
 }
 
@@ -82,14 +82,14 @@ a {
   position: relative;
   text-align: center;
   background:
-    radial-gradient(ellipse 60% 45% at 50% 0%, rgba(255, 90, 0, 0.22), transparent 70%),
+    radial-gradient(ellipse 60% 45% at 50% 0%, rgba(212, 175, 55, 0.22), transparent 70%),
     radial-gradient(ellipse 40% 30% at 85% 90%, rgba(201, 162, 39, 0.10), transparent 70%),
     #000000;
 }
 
 .hero-tag {
   display: inline-block;
-  border: 1px solid rgba(255, 90, 0, 0.55);
+  border: 1px solid rgba(212, 175, 55, 0.55);
   border-radius: 999px;
   padding: 0.4rem 1.1rem;
   margin-bottom: 1.5rem;
@@ -179,7 +179,7 @@ a {
 .stats {
   background: var(--surface);
   padding: 3rem 2rem;
-  border-top: 1px solid rgba(255, 90, 0, 0.35);
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
   border-bottom: 1px solid var(--surface-border);
 }
 
@@ -321,7 +321,7 @@ a {
   width: min(320px, 80vw);
   aspect-ratio: 1;
   border-radius: 50%;
-  border: 2px solid rgba(255, 90, 0, 0.5);
+  border: 2px solid rgba(212, 175, 55, 0.5);
   display: flex;
   align-items: center;
   justify-content: center;
@@ -345,7 +345,7 @@ a {
 
 .footer {
   background: #000000;
-  border-top: 1px solid rgba(255, 90, 0, 0.35);
+  border-top: 1px solid rgba(212, 175, 55, 0.35);
   padding: 3rem 2rem 2rem;
   text-align: center;
 }
