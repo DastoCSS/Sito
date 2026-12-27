@@ -53,7 +53,7 @@ document.addEventListener('DOMContentLoaded', () => {
     if (!heroActions) return;
 
     const downloadBtn = document.createElement('a');
-    downloadBtn.href = 'pdf/preventivo-dastodj.pdf';
+    downloadBtn.href = 'pdf/Listino prezzi.pdf';
     downloadBtn.className = 'cta-secondary';
     downloadBtn.setAttribute('download', 'Preventivo-DASTØ-DJ.pdf');
     downloadBtn.innerHTML = '📄 Scarica Info PDF';
